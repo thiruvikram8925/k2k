@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Inter:wght@100..900&family=JetBrains+Mono:wght@100..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", "Inter", sans-serif;
+  --font-stylish: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Coastal South India Palette */
+  --color-ocean-deep: #030509;
+  --color-ocean-navy: #080C14;
+  --color-accent: #D4AF37; /* Temple Gold */
+  --color-sandalwood: #FDF5E6;
+  --color-clay: #B7410E;
+  --color-paddy: #2D5A27;
+  --color-white-foam: #F8FAFC;
+}
+
+@layer base {
+  body {
+    @apply bg-ocean-deep text-white-foam antialiased selection:bg-accent selection:text-ocean-deep;
+    overflow-x: hidden;
+    background-image: 
+      radial-gradient(circle at 0% 0%, rgba(183, 65, 14, 0.03) 0%, transparent 50%),
+      radial-gradient(circle at 100% 100%, rgba(212, 175, 55, 0.03) 0%, transparent 50%);
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-stylish tracking-tight text-white-foam;
+  }
+}
+
+.temple-border {
+  border-image: linear-gradient(to right, var(--color-accent) 0%, transparent 50%, var(--color-accent) 100%) 1;
+}
+
+.kalamkari-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M10 10c5-5 15-5 20 0s5 15 0 20-15 5-20 0-5-15 0-20z' fill='%23ffffff' fill-opacity='0.02'/%3E%3C/svg%3E");
+}
+
+.glass {
+  background: rgba(10, 15, 24, 0.4);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.ocean-bg {
+  background: radial-gradient(circle at 50% 50%, var(--color-ocean-navy) 0%, var(--color-ocean-deep) 100%);
+}
+
+.cyan-glow {
+  text-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
+}
+
+.card-gradient {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0) 100%);
+}
+
+.badge-gradient {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-linear-to-r from-white via-white to-white/40;
+}
+
+/* Custom smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+  @apply antialiased;
+}
+
+@layer utilities {
+  .subtle-grid {
+    background-image: 
+      linear-gradient(to right, rgba(255,255,255,0.02) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255,255,255,0.02) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  @keyframes atmosphere {
+    0%, 100% { opacity: 0.5; transform: scale(1); }
+    50% { opacity: 0.8; transform: scale(1.1); }
+  }
+
+  .animate-atmosphere {
+    animation: atmosphere 15s infinite ease-in-out;
+  }
+}
