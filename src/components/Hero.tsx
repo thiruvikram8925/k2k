@@ -27,7 +27,7 @@ export default function Hero() {
         className="absolute inset-0 z-0"
       >
         <img 
-          src="/src/assets/images/kerala_fishing_boat_sunrise_1779119497997.png" 
+          src="/images/kerala_fishing_boat_sunrise_1779119497997.png" 
           alt="South Indian Coastal Sunrise" 
           className="w-full h-full object-cover"
           referrerPolicy="no-referrer"
@@ -92,7 +92,7 @@ export default function Hero() {
           <div className="relative group">
             <div className="absolute -inset-8 bg-ocean-aqua/10 blur-[100px] rounded-full opacity-50 group-hover:opacity-75 transition-opacity duration-1000" />
             <img 
-              src="/src/assets/images/kadal_logo_custom.png.jpeg" 
+              src="/images/kadal_logo_custom.png.jpeg" 
               alt="KADAL 2 KADAAI Signature Logo" 
               className="relative w-full max-w-[350px] h-auto object-contain drop-shadow-[0_20px_50px_rgba(0,0,0,0.3)] brightness-110"
               referrerPolicy="no-referrer"

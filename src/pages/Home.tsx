@@ -69,7 +69,7 @@ export default function Home() {
                initial={{ opacity: 0, scale: 0.9 }}
                whileInView={{ opacity: 1, scale: 1 }}
                transition={{ duration: 0.8 }}
-               src="/src/assets/images/fresh_prawns_ice_1778987143465.png" 
+               src="/images/fresh_prawns_ice_1778987143465.png" 
                className="w-full max-w-md mx-auto group-hover:scale-105 transition-transform duration-1000 grayscale-[0.2]"
              />
            </div>
